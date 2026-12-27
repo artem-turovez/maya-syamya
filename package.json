@@ -1,0 +1,30 @@
+{
+  "name": "maya-syamya",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host --port 4173",
+    "start": "node scripts/start-demo.mjs",
+    "start:offline": "node scripts/start-demo.mjs --offline",
+    "deploy": "node scripts/deploy-pages.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@fontsource/nunito": "^6.0.1",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
